@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Ram Ram 1080</string>
+    <string name="brand_title">RAM RAM 1080 TIMES</string>
+    <string name="brand_tagline">One Name. One Devotion. One Worldwide Mission.</string>
+    <string name="jai_shri_ram">Jai Shri Ram</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_book">Book Jaap</string>
+    <string name="nav_counter">Counter</string>
+    <string name="nav_connect">Connect</string>
+    <string name="paid_service_badge">PAID DEVOTIONAL SERVICE</string>
+    <string name="no_registration_badge">No Registration Required</string>
+</resources>

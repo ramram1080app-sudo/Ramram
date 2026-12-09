@@ -1,0 +1,6 @@
+{
+  "name": "Ram Ram 1080",
+  "description": "Worldwide devotional platform for 1080 Ram Naam Jaap services and personal Jaap chanting counter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
